@@ -1,0 +1,2 @@
+Testiram funkcionalnost za logoavanje.
+Testiram unos E-maila.
